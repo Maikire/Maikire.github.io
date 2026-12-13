@@ -9,6 +9,14 @@
 
 
     <url>
+        <loc>https://maikire.xyz/2026/02/21/ComputerGraphics/Physics-Based%20Rendering/%E5%8F%8C%E5%90%91%E5%8F%8D%E5%B0%84%E5%88%86%E5%B8%83%E5%87%BD%E6%95%B0%EF%BC%88BRDF%EF%BC%89/</loc>
+        <lastmod>2026-12-13T13:37:03.652Z</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.6</priority>
+
+    </url>
+
+    <url>
         <loc>https://maikire.xyz/2026/10/15/Unity/UnityFramework/%E5%AD%98%E6%A1%A3%E6%A1%86%E6%9E%B6/</loc>
         <lastmod>2026-10-23T10:03:18.137Z</lastmod>
         <changefreq>weekly</changefreq>
@@ -107,14 +115,6 @@
     <url>
         <loc>https://maikire.xyz/2026/02/20/ComputerGraphics/Physics-Based%20Rendering/%E5%9F%BA%E4%BA%8E%E7%89%A9%E7%90%86%E7%9A%84%E6%B8%B2%E6%9F%93/</loc>
         <lastmod>2026-07-02T13:49:05.257Z</lastmod>
-        <changefreq>weekly</changefreq>
-        <priority>0.6</priority>
-
-    </url>
-
-    <url>
-        <loc>https://maikire.xyz/2026/02/21/ComputerGraphics/Physics-Based%20Rendering/%E5%8F%8C%E5%90%91%E5%8F%8D%E5%B0%84%E5%88%86%E5%B8%83%E5%87%BD%E6%95%B0%EF%BC%88BRDF%EF%BC%89/</loc>
-        <lastmod>2026-06-14T05:12:36.674Z</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.6</priority>
 
