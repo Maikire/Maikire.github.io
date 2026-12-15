@@ -1,3 +1,3 @@
 # Blog
 
-[study notes](https://maikire.xyz/)
+[Study notes](https://maikire.xyz/)
