@@ -254,7 +254,7 @@
 &lt;p&gt;提交前通过所有模块快照建立  &lt;code&gt;previous[]&lt;/code&gt; 。如果采集旧快照失败，提交尚未开始，业务状态不会被框架恢复流程修改&lt;br /&gt;
 提交阶段从前到后调用 Restore。失败后，从抛出异常的那个模块开始反向回退，包含失败模块，因为它可能在抛出前已经部分修改状态。尚未执行 Restore 的模块无需回退&lt;br /&gt;
 原始恢复异常和回退异常聚合到  &lt;code&gt;SaveDataRestoreException&lt;/code&gt; 。只有原始异常时， &lt;code&gt;RuntimeStateConsistent&lt;/code&gt;  为 true，增加任意回退异常时为 false，调度器将会话设置为 Faulted&lt;br /&gt;
- 这个机制是对遵守快照契约的业务模块进行补偿恢复。Restore 中发出的网络请求、消耗外部资源、不可撤销的副作用不受旧 DTO 自动回退&lt;/p&gt;
+ 这个机制是对遵守快照契约的业务模块进行补偿恢复&lt;/p&gt;
 &lt;h2 id=&#34;提交与取消的边界&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#提交与取消的边界&#34;&gt;#&lt;/a&gt; 提交与取消的边界&lt;/h2&gt;
 &lt;p&gt;ApplyRestore 是同步提交阶段，开始前检查 token，逐模块恢复期间不会再次取消，避免因半途取消主动留下一组部分恢复的对象。Restore 抛出时仍执行完整回退&lt;br /&gt;
 成功后切换当前栏位，并调用可选  &lt;code&gt;OnRestored(!loaded)&lt;/code&gt; 。 &lt;code&gt;!loaded&lt;/code&gt;  表示整份文件缺失走默认分支&lt;/p&gt;
